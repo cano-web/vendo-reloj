@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 420px;
+      margin: 60px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #555;
+    }
+
+    .buy-btn {
+      display: block;
+      margin-top: 25px;
+      padding: 15px;
+      background: #25D366;
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      border-radius: 8px;
+    }
+
+    .buy-btn:hover {
+      background: #1ebe5b;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Product Name</h1>
+    <p>Short description of the product.</p>
+
+    <a
+      class="buy-btn"
+      href="https://wa.me/XXXXXXXXXXX?text=Hi%20I%20am%20interested%20in%20this%20product:%20https://YOURUSERNAME.github.io/YOURREPO/"
+      target="_blank"
+    >
+      Buy on WhatsApp
+    </a>
+  </div>
+
+</body>
+</html>
